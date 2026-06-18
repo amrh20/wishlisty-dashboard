@@ -14,7 +14,7 @@ npm run dev            # http://localhost:5173
 
 | Variable | Description |
 |----------|-------------|
-| `VITE_API_URL` | API base URL (default: `https://wishlisty-backend.onrender.com/api`) |
+| `VITE_API_URL` | API base URL (default: `https://wish-listy-backend.onrender.com/api`) |
 | `VITE_BASE_PATH` | Router/asset base (default `/` for Vercel; use `/admin/` only if served from the API host) |
 
 ## Login
@@ -32,7 +32,7 @@ Then sign in with that email/phone and password. Only `role === 'admin'` account
 
 1. Import this repo in Vercel.
 2. Add environment variable:
-   - `VITE_API_URL` = `https://wishlisty-backend.onrender.com/api`
+   - `VITE_API_URL` = `https://wish-listy-backend.onrender.com/api`
 3. Deploy (build: `npm run build`, output: `dist`).
 
 `vercel.json` includes SPA rewrites so client-side routes work.
